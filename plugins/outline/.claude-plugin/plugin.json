@@ -1,0 +1,5 @@
+{
+  "name": "outline",
+  "description": "自分のプロンプトを番号・時刻付きで横のペインに一覧表示する",
+  "types": "./types/index.d.ts"
+}
