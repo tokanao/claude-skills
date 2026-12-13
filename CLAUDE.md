@@ -16,9 +16,5 @@
 - outline は origin が composer / bridge かつ非スラッシュコマンドのみ記録（通知・SDK 由来を除外）
 
 ## 作業中
-- タスク: outline mod の作成と公開
-- 完了ステップ: 実装・validate・test・tsc・headless 読み込み確認、README 追記、commit
-- 次の一手: push → marketplace add / install
-- 中断時の注意: なし
 
 ## TODO
